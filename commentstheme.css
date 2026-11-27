@@ -1,0 +1,73 @@
+/* Giscus custom theme, built from the site's root colors:
+   aqua #dcf7f3, brown #805841, pink #ffd8d8, cream #fffcdd, red #f5a2a2, main #ffffff */
+
+main {
+  color-scheme: light;
+
+  /* text */
+  --color-fg-default: #805841;
+  --color-fg-muted: #94705a;
+  --color-fg-subtle: #b08f7b;
+
+  /* backgrounds */
+  --color-canvas-default: #ffffff;
+  --color-canvas-overlay: #fffcdd;
+  --color-canvas-inset: #fffcdd;
+  --color-canvas-subtle: #fffcdd;
+
+  /* borders */
+  --color-border-default: #805841;
+  --color-border-muted: #e6cfc2;
+  --color-neutral-muted: #f5e9e0;
+
+  /* links and highlights */
+  --color-accent-fg: #805841;
+  --color-accent-emphasis: #805841;
+  --color-accent-muted: #f5a2a2;
+  --color-accent-subtle: #dcf7f3;
+
+  /* normal buttons */
+  --color-btn-text: #805841;
+  --color-btn-bg: #fffcdd;
+  --color-btn-border: #805841;
+  --color-btn-shadow: none;
+  --color-btn-inset-shadow: none;
+  --color-btn-hover-bg: #dcf7f3;
+  --color-btn-hover-border: #805841;
+  --color-btn-active-bg: #dcf7f3;
+  --color-btn-active-border: #805841;
+  --color-btn-selected-bg: #dcf7f3;
+
+  /* main "Comment" button */
+  --color-btn-primary-text: #805841;
+  --color-btn-primary-bg: #ffd8d8;
+  --color-btn-primary-border: #805841;
+  --color-btn-primary-shadow: none;
+  --color-btn-primary-inset-shadow: none;
+  --color-btn-primary-hover-bg: #f5a2a2;
+  --color-btn-primary-hover-border: #805841;
+  --color-btn-primary-selected-bg: #f5a2a2;
+  --color-btn-primary-selected-shadow: none;
+  --color-btn-primary-disabled-text: #b08f7b;
+  --color-btn-primary-disabled-bg: #f5e9e0;
+  --color-btn-primary-disabled-border: #e6cfc2;
+
+  /* menus, tabs and toggles */
+  --color-action-list-item-default-hover-bg: #dcf7f3;
+  --color-segmented-control-bg: #fffcdd;
+  --color-segmented-control-button-bg: #ffffff;
+  --color-segmented-control-button-selected-border: #805841;
+
+  /* focus ring */
+  --color-primer-shadow-focus: 0 0 0 3px #f5a2a2;
+
+  /* reactions */
+  --color-social-reaction-bg-hover: #dcf7f3;
+  --color-social-reaction-bg-reacted-hover: #ffd8d8;
+
+  /* status colors (badges, errors) */
+  --color-success-fg: #805841;
+  --color-attention-fg: #805841;
+  --color-danger-fg: #c0504d;
+  --color-danger-emphasis: #c0504d;
+}
